@@ -21,11 +21,11 @@ const texts = ({
           pt: 'Desenvolvimento'
         },
         paragraphs: {
-          en: ['I have 9 years of experience in software development, working mainly with a focus on web front-end.',
+          en: ['I have been working with software development since 2014, mainly focusing on front-end web.',
             'I have extensive knowledge of HTML, CSS, JavaScript and TypeScript, as well as experience with frameworks such as React and Angular. I work with agile methodologies, and have knowledge of unit testing and versioning with Git.'
           ],
           pt: [
-            'Tenho 9 anos de experiência em desenvolvimento de software, atuando principalmente com foco em front-end web.',
+            'Trabalho desde 2014 com desenvolvimento de software, atuando principalmente com foco em front-end web.',
             'Tenho amplo domínio de HTML, CSS, JavaScript e TypeScript, além de experiência com frameworks como React e Angular. Trabalho com metodologias ágeis, possuo conhecimento em testes unitários e versionamento com Git.'
           ]
         },
@@ -44,11 +44,11 @@ const texts = ({
       },
       details: {
         paragraphs: {
-          en: ['I have 9 years of experience in software development, currently working as a frontend developer and UX designer.',
+          en: ['I have been working in software development since 2014 and currently work as a frontend developer and experience designer.',
             'I graduated from IFSul as a computer technician (2014) and I have a degree in Digital Design from ULBRA (2024).'
           ],
           pt: [
-            'Tenho 9 anos de experiência em desenvolvimento de software, atuo hoje como desenvolvedora frontend e designer de experiência.',
+            'Desde 2014 na área de desenvolvimento de software, atuo hoje como desenvolvedora frontend e designer de experiência.',
             'Sou formada pelo IFSul como técnica em informática (2014) e sou graduada em Design Digital pela ULBRA (2024).'
           ]
         },
@@ -62,11 +62,11 @@ const texts = ({
     uiux: {
       details: {
         paragraphs: {
-          en: ['I am an UX designer with 3 years of experience in digital projects, especially corporate tools. I have experience with design systems, prototyping and creating components that balance usability and visual consistency.',
+          en: ['I have been working as a designer on digital projects since 2022, especially on corporate tools. I have experience with design systems, prototyping, and developing components that balance usability and visual consistency.',
             'I graduated in Digital Design in 2024 and continue to combine practice, research and empathy to create human-centered experiences.'
           ],
           pt: [
-            'Sou designer de experiência com 3 anos de atuação em projetos digitais, especialmente ferramentas corporativas. Tenho experiência com design systems, prototipação e criação de componentes que equilibram usabilidade e consistência visual.',
+            'Atuo como designer em projetos digitais desde 2022, especialmente em ferramentas corporativas. Tenho experiência com design systems, prototipação e desenvolvimento de componentes que conciliam usabilidade e consistência visual.',
             'Me formei em Design Digital em 2024 e sigo combinando prática, pesquisa e empatia para criar experiências centradas nas pessoas.']
         },
         footer: {
