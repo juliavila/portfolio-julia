@@ -22,7 +22,7 @@ function BentoCardDevelopment({ showDetails, onClose, onFocus }: Props) {
     <p>
       {var1}
       <a
-        href="https://github.com/juliavila/portfolio-2025"
+        href="https://github.com/juliavila/portfolio-julia"
         target="_blank"
       >
         Github

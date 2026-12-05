@@ -6,8 +6,8 @@ const texts = ({
     }
   },
   foooter: {
-    en: 'Designed and Built by Júlia Lima • 2025',
-    pt: 'Projetado e desenvolvido por Júlia Lima • 2025'
+    en: 'Designed and Built by Júlia Lima',
+    pt: 'Projetado e desenvolvido por Júlia Lima'
   },
   header: {
     en: 'Portfolio',
