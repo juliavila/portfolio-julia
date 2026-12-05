@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/portifolio-2025/',
+  base: '/portfolio-2025/',
   css: {
     preprocessorOptions: {
       less: {

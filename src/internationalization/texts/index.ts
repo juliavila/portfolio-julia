@@ -10,8 +10,8 @@ const texts = ({
     pt: 'Projetado e desenvolvido por Júlia Lima • 2025'
   },
   header: {
-    en: 'Portifolio',
-    pt: 'Portifólio'
+    en: 'Portfolio',
+    pt: 'Portfólio'
   },
   bentoCard: {
     development: {
