@@ -1,38 +1,48 @@
 @use './../../styles/' as *;
 
 .marquee {
+  // lets each copy be at least as wide as the bar (cqw units)
+  container-type: inline-size;
   width: 100%;
-  position: relative;
   overflow: hidden;
   height: 32px;
+  display: flex;
+  align-items: center;
 
-  p {
-    margin: 0 auto;
+  .track {
+    display: flex;
+    width: max-content;
+    animation-name: marquee;
+    animation-duration: var(--marquee-duration, 12s);
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  .item {
+    flex-shrink: 0;
+    // a copy never narrower than the bar, so no empty gap shows up during the loop
+    min-width: 100cqw;
+    padding-right: 0.4em;
+    box-sizing: border-box;
     white-space: nowrap;
-    overflow: hidden;
-    position: absolute;
-    min-width: 100%;
-
-    span {
-      display: inline-block;
-      padding-left: calc(100% + 6px);
-      animation: marquee 8s linear infinite;
-      font-size: 22px;
-    }
-
-    span.text-2 {
-      animation-delay: 4s;
-    }
+    font-size: 22px;
   }
 
   @keyframes marquee {
-    0% {
-      transform: translate(0, 0);
+    from {
+      transform: translateX(0);
     }
 
-    100% {
-      transform: translate(-100%, 0);
+    // one copy's width: the second copy lands exactly where the first started
+    to {
+      transform: translateX(-50%);
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee .track {
+    animation: none;
   }
 }
 
@@ -40,7 +50,7 @@
   .marquee {
     height: 26px;
 
-    p span {
+    .item {
       font-size: 16px;
       line-height: 26px;
     }

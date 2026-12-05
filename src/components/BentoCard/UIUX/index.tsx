@@ -44,7 +44,7 @@ function BentoCardUIUX({ showDetails, onFocus, onClose }: Props) {
         />
         :
         <button className={styles.container} onClick={onFocus}>
-          {text.map((value, index) => <Characeter char={value} index={index} />)}
+          {text.map((value, index) => <Characeter key={index} char={value} index={index} />)}
         </button>
     }
   </BentoCard>
@@ -58,7 +58,6 @@ function Characeter({ char, index }: { char: string, index: number }) {
   const onMouseLeave = () => setIsDark(current => !current)
 
   return <p
-    key={`${char}${index}`}
     className={colorStyle}
     onMouseLeave={onMouseLeave}>
     {char}
