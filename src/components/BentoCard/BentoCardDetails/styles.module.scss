@@ -59,6 +59,15 @@
       letter-spacing: 1.1pt;
     }
 
+    a {
+      color: $color-highlight;
+      text-decoration: underline;
+
+      &:hover {
+        background-color: $color-highlight;
+        color: $color-light
+      }
+    }
   }
 
   .footer {
@@ -69,16 +78,6 @@
     a {
       @include montserrat-alternates-regular-italic();
       text-align: left;
-    }
-
-    a {
-      color: $color-highlight;
-      text-decoration: underline;
-
-      &:hover {
-        background-color: $color-highlight;
-        color: $color-light
-      }
     }
   }
 }

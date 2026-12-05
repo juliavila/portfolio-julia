@@ -1,6 +1,8 @@
 @use './../../../styles' as *;
 
 .links {
+  // lets the link font size follow the card width (cqi units)
+  container-type: inline-size;
 
   &:hover .content .link {
     color: $color-dark;
@@ -22,12 +24,12 @@
       text-decoration: none;
       @include montserrat-alternates-light();
       @include text-stroke($color-dark);
-      font-size: 48px;
+      font-size: 44px;
       text-transform: uppercase;
       color: $color-light;
       border-bottom: solid 4px transparent;
       letter-spacing: 4px;
-      max-width: 280px;
+      max-width: 336px;
 
       &:hover {
         @include montserrat-alternates-black();
@@ -47,10 +49,10 @@
   }
 }
 
-@media (max-height: $layout-breakpoint-medium-height) and (orientation: landscape) {
+@media (max-height: $layout-breakpoint-medium-height) and (orientation: portrait) {
   .links {
     .content .link {
-      font-size: 35px;
+      font-size: 36px;
       letter-spacing: 3.2px;
     }
   }

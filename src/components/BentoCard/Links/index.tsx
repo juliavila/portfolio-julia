@@ -18,8 +18,8 @@ const links: Links[] = [
     url: 'https://www.behance.net/julia_vila'
   },
   {
-    name: 'codepen',
-    url: 'https://codepen.io/juliavila'
+    name: 'temperado',
+    url: 'https://temperadoreceitas.com.br'
   }
 ]
 

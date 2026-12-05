@@ -1,5 +1,6 @@
 import { ReactElement, useContext } from 'react';
 import Button from '../../Button';
+import LinkedText from '../../LinkedText';
 import styles from './styles.module.scss';
 import texts from '../../../internationalization/texts';
 import { InternacionalizationContext } from '../../../context/internacionalizationContext';
@@ -21,7 +22,9 @@ function BentoCardDetails({ onClose, title, paragraphs, footer }: Props) {
     </div>
     <div className={styles.content}>
       <h2>{title}</h2>
-      {paragraphs.map(p => <p key='p'>{p}</p>)}
+      {paragraphs.map((paragraph, index) =>
+        <p key={index}><LinkedText text={paragraph} /></p>
+      )}
       {footer &&
         <div className={styles.footer}>{footer}</div>
       }

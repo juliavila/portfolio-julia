@@ -44,13 +44,13 @@ function BentoCardUIUX({ showDetails, onFocus, onClose }: Props) {
         />
         :
         <button className={styles.container} onClick={onFocus}>
-          {text.map(characeter)}
+          {text.map((value, index) => <Characeter char={value} index={index} />)}
         </button>
     }
   </BentoCard>
 }
 
-function characeter(char: string, index: number) {
+function Characeter({ char, index }: { char: string, index: number }) {
   const [isDark, setIsDark] = useState<boolean>(index > 1);
 
   const colorStyle = styles[colors[Number(isDark)]]
